@@ -4,8 +4,8 @@
   "description": "AI taxpayer discovery software that links utility, property, CAC and bank-feed records so state revenue boards can find unregistered and under-assessed taxpayers and rank them for audit, with the evidence attached.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f6f2ef",
-  "theme_color": "#f6f2ef",
+  "background_color": "#160c17",
+  "theme_color": "#160c17",
   "icons": [
     {
       "src": "/favicon.svg",

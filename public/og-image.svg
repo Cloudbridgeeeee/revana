@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#f6f2ef"/>
-  <rect x="770" y="0" width="430" height="630" fill="#4a1d3f"/>
-  <g transform="translate(80 78) scale(0.9)"><circle cx="32" cy="32" r="22" fill="none" stroke="#4a1d3f" stroke-width="9" /><circle cx="32" cy="32" r="7" fill="#f5b841" /></g>
-  <text x="152" y="122" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#1a0e19" letter-spacing="-1">Revana</text>
-  <text x="80" y="300" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#1a0e19" letter-spacing="-2">Close the tax gap with</text>
-  <text x="80" y="376" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#1a0e19" letter-spacing="-2">intelligence, not</text>
-  <text x="80" y="452" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#1a0e19" letter-spacing="-2">guesswork.</text>
-  <rect x="80" y="498" width="160" height="6" rx="3" fill="#f5b841"/>
-  <g transform="translate(820 150) scale(3.2)"><circle cx="32" cy="32" r="22" fill="none" stroke="#f5b841" stroke-width="9" /><circle cx="32" cy="32" r="7" fill="#f6f2ef" /></g>
-  <text x="820" y="420" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f6f2ef" fill-opacity=".85">Find the revenue your</text>
-  <text x="820" y="454" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f6f2ef" fill-opacity=".85">state is missing.</text>
+  <rect width="1200" height="630" fill="#160c17"/>
+  <rect x="770" y="0" width="430" height="630" fill="#f5b841"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="32" cy="32" r="22" fill="none" stroke="#f5b841" stroke-width="9" /><circle cx="32" cy="32" r="7" fill="#f9d389" /></g>
+  <text x="152" y="122" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#fefaf2" letter-spacing="-1">Revana</text>
+  <text x="80" y="300" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefaf2" letter-spacing="-2">Close the tax gap with</text>
+  <text x="80" y="376" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefaf2" letter-spacing="-2">intelligence, not</text>
+  <text x="80" y="452" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fefaf2" letter-spacing="-2">guesswork.</text>
+  <rect x="80" y="498" width="160" height="6" rx="3" fill="#f9d389"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="32" cy="32" r="22" fill="none" stroke="#f9d389" stroke-width="9" /><circle cx="32" cy="32" r="7" fill="#160c17" /></g>
+  <text x="820" y="420" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#160c17" fill-opacity=".85">Find the revenue your</text>
+  <text x="820" y="454" font-family="Space Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#160c17" fill-opacity=".85">state is missing.</text>
 </svg>
