@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Revana.
 - Founder: Folasade Akinwumi (Founder & CEO)
 - Co-founder: Aisha Bello (Co-founder & CTO)
 - Co-founder: Chinedu Okeke (Co-founder, Forensic Accounting)
-- Contact: folasade@revana.site
+- Contact: folasade@revana.fun
 - Business model: Annual licence by state or agency
 
 ## Stack
